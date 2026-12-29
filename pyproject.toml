@@ -21,7 +21,7 @@ include = [
 
 [tool.poetry.dependencies]
 python = "^3.10"
-platzky = ">=2.0.0a12,<3.0.0"
+platzky = ">=2.0.0a23,<3.0.0"
 
 [tool.poetry.plugins."platzky.plugins"]
 umami = "platzky_umami:UmamiPlugin"
